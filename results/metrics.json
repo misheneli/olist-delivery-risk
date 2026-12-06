@@ -1,0 +1,150 @@
+{
+  "slots_per_day": 10,
+  "selected_on_validation": "logistic",
+  "splits": {
+    "train": {
+      "rows": 51947,
+      "late": 4177,
+      "days": 422
+    },
+    "validation": {
+      "rows": 16798,
+      "late": 2170,
+      "days": 82
+    },
+    "test": {
+      "rows": 12252,
+      "late": 444,
+      "days": 60
+    }
+  },
+  "validation": {
+    "shortest_promise": {
+      "ap": 0.11285431418010135,
+      "roc_auc": 0.4552416992095205,
+      "picked": 812,
+      "late_caught": 52,
+      "queue_precision": 0.06403940886699508,
+      "queue_recall": 0.023963133640552997
+    },
+    "seller_history": {
+      "ap": 0.12961332480667254,
+      "roc_auc": 0.4963693768279759,
+      "picked": 812,
+      "late_caught": 133,
+      "queue_precision": 0.16379310344827586,
+      "queue_recall": 0.06129032258064516
+    },
+    "logistic": {
+      "ap": 0.21821067227906166,
+      "roc_auc": 0.652821698554253,
+      "picked": 812,
+      "late_caught": 241,
+      "queue_precision": 0.29679802955665024,
+      "queue_recall": 0.11105990783410138
+    },
+    "forest": {
+      "ap": 0.22156142941626,
+      "roc_auc": 0.6631329632331908,
+      "picked": 812,
+      "late_caught": 206,
+      "queue_precision": 0.2536945812807882,
+      "queue_recall": 0.09493087557603687
+    },
+    "boosting": {
+      "ap": 0.21493095987618166,
+      "roc_auc": 0.65901663875479,
+      "picked": 812,
+      "late_caught": 211,
+      "queue_precision": 0.25985221674876846,
+      "queue_recall": 0.09723502304147466
+    },
+    "boosting_no_history": {
+      "ap": 0.2262640840236912,
+      "roc_auc": 0.6580882695770627,
+      "picked": 812,
+      "late_caught": 215,
+      "queue_precision": 0.2647783251231527,
+      "queue_recall": 0.09907834101382489
+    }
+  },
+  "test": {
+    "shortest_promise": {
+      "ap": 0.05814641462494039,
+      "roc_auc": 0.6012563630703874,
+      "picked": 589,
+      "late_caught": 36,
+      "queue_precision": 0.06112054329371817,
+      "queue_recall": 0.08108108108108109
+    },
+    "seller_history": {
+      "ap": 0.04813143726260399,
+      "roc_auc": 0.5546773908054395,
+      "picked": 589,
+      "late_caught": 39,
+      "queue_precision": 0.06621392190152801,
+      "queue_recall": 0.08783783783783784
+    },
+    "logistic": {
+      "ap": 0.06335796411315855,
+      "roc_auc": 0.631909920591323,
+      "picked": 589,
+      "late_caught": 53,
+      "queue_precision": 0.0899830220713073,
+      "queue_recall": 0.11936936936936937
+    },
+    "forest": {
+      "ap": 0.061662426271204156,
+      "roc_auc": 0.6371140576552162,
+      "picked": 589,
+      "late_caught": 44,
+      "queue_precision": 0.07470288624787776,
+      "queue_recall": 0.0990990990990991
+    },
+    "boosting": {
+      "ap": 0.07768428351506586,
+      "roc_auc": 0.6552358379721185,
+      "picked": 589,
+      "late_caught": 57,
+      "queue_precision": 0.0967741935483871,
+      "queue_recall": 0.12837837837837837
+    },
+    "boosting_no_history": {
+      "ap": 0.07036215936066656,
+      "roc_auc": 0.6443415595473522,
+      "picked": 589,
+      "late_caught": 57,
+      "queue_precision": 0.0967741935483871,
+      "queue_recall": 0.12837837837837837
+    }
+  },
+  "test_segments": {
+    "cold_seller": {
+      "n": 889,
+      "late_rate": 0.04274465691788527,
+      "ap": 0.08788594123934598
+    },
+    "known_seller": {
+      "n": 11363,
+      "late_rate": 0.03573000088004928,
+      "ap": 0.06200618999057923
+    }
+  },
+  "test_budget_sensitivity": {
+    "5": {
+      "late_caught": 28,
+      "queue_precision": 0.09364548494983277,
+      "queue_recall": 0.06306306306306306
+    },
+    "10": {
+      "late_caught": 53,
+      "queue_precision": 0.0899830220713073,
+      "queue_recall": 0.11936936936936937
+    },
+    "20": {
+      "late_caught": 88,
+      "queue_precision": 0.07527801539777587,
+      "queue_recall": 0.1981981981981982
+    }
+  }
+}
